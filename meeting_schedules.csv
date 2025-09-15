@@ -1,0 +1,11 @@
+Meeting_ID,Date_Created,User_Email,Meeting_Date,Meeting_Time,Purpose,Reason,Status,Confirmation_Code,Property_Code,Additional_Notes
+MOCK_20250914_102943,2025-09-14 10:29:43,john.doe@example.com,15-09-2025,09:00AM,Property Discussion,I want to discuss the price negotiation and finalize the purchase terms,confirmed,CONF_102943,P-132,N/A
+MOCK_20250914_104001,2025-09-14 10:40:01,test@example.com,15-09-2025,09:00AM,Property Discussion,I want to discuss price negotiation,confirmed,CONF_104001,P-132,N/A
+MOCK_20250914_110022,2025-09-14 11:00:22,test@example.com,15-09-2025,09:00AM,General Meeting,property discussion,confirmed,CONF_110022,,N/A
+MOCK_20250914_110912,2025-09-14 11:09:12,test@recovery.com,15-09-2025,09:00AM,General Meeting,property discussion,confirmed,CONF_110912,,N/A
+MOCK_20250914_111145,2025-09-14 11:11:45,manansharma747@gmail.com,15-09-2025,09:00AM,General Meeting,for property discussion,confirmed,CONF_111145,,N/A
+MOCK_20250914_111638,2025-09-14 11:16:38,manansharma747@gmail.com,15-09-2025,09:00AM,General Meeting,schedule a meeting,confirmed,CONF_111638,,N/A
+MTG_20250914_160808,2025-09-14 16:08:08,seemantkaushal04@gmail.com,15-09-2025,09:00AM,Property Discussion,for the property visit,confirmed,CONF_2081d023,P-132,Meeting scheduled via system. Reason: for the property visit
+MTG_20250914_162411,2025-09-14 16:24:11,manansharma747@gmail.com,15-09-2025,09:00AM,Meeting with Seller,business discussion,confirmed,CONF_cb6209e5,,Meeting scheduled via system. Reason: business discussion
+MTG_20250914_165730,2025-09-14 16:57:30,seemantkaushal04@gmail.com,15-09-2025,09:00AM,Property Discussion,shite visit,confirmed,CONF_aea879ca,P-132,Meeting scheduled via system. Reason: shite visit
+MTG_20250915_202031,2025-09-15 20:20:31,manansharma747@gmail.com,16-09-2025,09:00AM,General Meeting,business discussion,confirmed,CONF_b4b1a0ba,,Meeting scheduled via system. Reason: business discussion
